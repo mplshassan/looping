@@ -3,4 +3,9 @@ name = "looping"
 version = "0.1.0"
 description = "Looped vs. deep transformers on polynomial differentiation"
 requires-python = ">=3.10"
-dependencies = ["torch"]
+dependencies = [
+    "numpy>=2.2.6",
+    "onnx>=1.23.2",
+    "onnxscript>=0.7.2",
+    "torch",
+]
