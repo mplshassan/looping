@@ -1,6 +1,6 @@
 # *looping*
 
-Compares a weight-shared **Looped Transformer** (`prelude -> core x N -> coda` with a learned gate) against a standard **8-layer Transformer** on symbolic polynomial differentiation ($4x^3 + 2x^2 + 5x$ -> $12x^2 + 4x + 5$).
+Compares a weight-shared **Looped Transformer** (`prelude -> core x N -> coda` with a learned gate) against a standard **8-layer Transformer** on symbolic polynomial differentiation ($4x^3 + 2x^2 + 5x \rightarrow 12x^2 + 4x + 5$).
 
 ## Setup & Usage
 
